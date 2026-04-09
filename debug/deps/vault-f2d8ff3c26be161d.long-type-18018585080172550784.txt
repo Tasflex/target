@@ -1,0 +1,1 @@
+Filter<std::collections::hash_map::Values<'_, u32, Customer>, {closure@vault\src\lib.rs:38:13: 38:16}>
